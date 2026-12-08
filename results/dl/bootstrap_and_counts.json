@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "pIC50": {
+      "references": 3972,
+      "heldout": 997,
+      "eligible": 619,
+      "unseen_scaffold": 887,
+      "unseen_scaffold_eligible": 530,
+      "temporal": {
+        "cutoff": "2026-01-01",
+        "references": 2009,
+        "heldout": 419,
+        "eligible": 197
+      }
+    },
+    "pKd": {
+      "references": 2380,
+      "heldout": 595,
+      "eligible": 446,
+      "unseen_scaffold": 156,
+      "unseen_scaffold_eligible": 139
+    }
+  },
+  "bootstrap": {
+    "pIC50": {
+      "observed_improvement": 0.05732239282951024,
+      "ci95_percentile": [
+        -0.08251923801571268,
+        0.2295434477796725
+      ],
+      "protein_clusters": 124,
+      "repetitions": 3000,
+      "seed": 42
+    },
+    "pKd": {
+      "observed_improvement": 0.11996756602200842,
+      "ci95_percentile": [
+        -0.04839506992023241,
+        0.3192839025379412
+      ],
+      "protein_clusters": 79,
+      "repetitions": 3000,
+      "seed": 42
+    }
+  }
+}
