@@ -38,9 +38,14 @@ python scripts/run_boltz.py --boltz boltz --gpus 0
 
 The launcher uses single-sequence inputs and converts the saved affinity output using `pIC50 = 6 − affinity_pred_value`, as in the original run. It writes outputs under `boltz_run/`. The archived prediction table is the input for reproducing the reported benchmark.
 
-## Deep Learning extension
+## Completed Deep Learning experiments
 
-- [ ] Compare both baseline rankings across coverage levels and estimate the uncertainty of their 25%-coverage MAE difference with a protein-cluster bootstrap.
-- [ ] Evaluate a fallback confidence score for the 378 successful held-out pairs ineligible for same-protein scoring.
-- [ ] Check generalization on newer measurements or withheld molecular scaffolds. Report pKd and pIC50 separately.
-- [ ] Train a small neural network on frozen drug and protein embeddings to predict absolute error. Compare it with both baselines at matched coverage on the same held-out pairs.
+The [experiment report](results/dl/REPORT.md) presents the coverage curves, the protein bootstrap, the fallback for sparse reference groups, the unseen-scaffold and newer-record checks, and the frozen-embedding neural network. It reports Boltz-2 pIC50 and CheMLT-F pKd in separate tables.
+
+At 25% coverage on the 619 shared pIC50 pairs, observed MAE was **0.941** for the same-protein average, **0.884** for Tanimoto neighbours, and **0.966** for the neural network. The protein-bootstrap 95% interval for the neighbour improvement over the same-protein average was **[−0.083, 0.230]**.
+
+After installing the dependencies above, rerun the full extension with:
+
+```bash
+python scripts/run_dl_experiments.py
+```
