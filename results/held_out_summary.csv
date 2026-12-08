@@ -1,0 +1,5 @@
+endpoint,direction,ranking,held_out_successful,eligible,mae_all_eligible,retained_at_25pct,mae_at_25pct,spearman
+pIC50,same_protein,baseline_estimate,997,619,1.152765,155,0.941017,0.292036
+pIC50,same_protein,neighbor_estimate,997,619,1.152765,155,0.883695,0.313457
+pIC50,same_molecule,baseline_estimate,997,39,1.123208,10,0.64288,0.559583
+pIC50,same_molecule,neighbor_estimate,997,39,1.123208,10,0.554445,0.613563
