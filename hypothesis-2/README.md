@@ -1,5 +1,7 @@
 # Hypothesis 2 · Does local sparsity predict affinity error?
 
+[Project overview](../README.md) · [Hypothesis 3](../hypothesis-3/README.md)
+
 We expected drug–target pairs with sparse neighbourhoods to be harder to predict. We tested this on the QB5000 BindingDB benchmark. All 5,000 pairs had saved CheMLT-F predictions, and 4,555 had usable Boltz-2 predictions. The group comparison uses those same 4,555 pairs for both models.
 
 ## Main result
