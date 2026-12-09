@@ -1,0 +1,47 @@
+{
+  "arguments": {
+    "checkpoint": "Models/Stratified_CheMLT-F/model.safetensors",
+    "protein_model": "Pre-Training/ProteinModelDeb",
+    "output_dir": "boltz_neighbour_fresh",
+    "k": 5,
+    "bootstrap": 2000,
+    "check_only": false
+  },
+  "reference_unique_sequences": 1250,
+  "excluded_missing_reference_rows": 1,
+  "queries": 100,
+  "input_pairs": 1000,
+  "available_predictions": 992,
+  "missing_predictions": 8,
+  "checkpoint_sha256": "40dcb64277c2208974cb59ce9dff39b6d6212ae23b5d7432d6b2fb769872e9db",
+  "input_sha256": {
+    "boltz_affinity_only.zip": "bf3594bef0b7667597cf888dccb9c0dc6e18dcfb551d06fd585441e6acb1f9c5",
+    "input_pairs.csv": "0d6b0dac63f07a8c3533077afd8af59cc61d0b505426d82f4ae5779d6b2714ad",
+    "reference_proteins.csv": "fc02bc1bb448bd3e982e2fc9fa3238e97e7fcf63617509cba933045690064dbc"
+  },
+  "reference": "1250 benchmark proteins; NOT Boltz training set",
+  "self_exclusion": "Exact normalized sequence; reference deduplicated by sequence",
+  "primary_representation": "native_two_window",
+  "primary_metric": "mean of 5 neighbour cosine distances",
+  "primary_scope": "proteins with at least 5 completed pairs; expected 100",
+  "variants": {
+    "native_two_window": "Concatenated position-0 vectors from first 2 raw 512-token windows; empty second encoded as in supplied Davis implementation; tokens beyond 1024 ignored",
+    "empty_second_zeroed": "Same, but absent second-window vector zeroed",
+    "all_window_mean": "Diagnostic: token-count-weighted mean of position-0 vectors of ALL nonempty raw 512-token windows; later windows have no added CLS token; not the trained prediction representation",
+    "first_window_only": "Diagnostic: first window only; loses later sequence information"
+  },
+  "limitations": [
+    "All representation comparisons exploratory; do not select largest correlation as validated result",
+    "Protein-level bootstrap assumes independent proteins despite possible homology",
+    "Benchmark-sampled proteins, training overlap unknown",
+    "Boltz outputs reused; no affinity rerun; raw output converted via 6 - value",
+    "Old CSV values are used only after new scores computed, for comparison"
+  ],
+  "torch": "2.5.1+cu124",
+  "transformers": "4.45.2",
+  "embedding_seconds": 4.8238553130067885,
+  "device": "NVIDIA GeForce RTX 4090",
+  "tokenizer_all_sequences_match": true,
+  "hidden_size": 768,
+  "reference_over_1024_tokens": 12
+}

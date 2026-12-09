@@ -1,0 +1,9 @@
+molecule_metric,protein_cutoff,molecule_cutoff,protein_group,molecule_group,n_pairs,chemltf_raw_davis_mae_vs_pKd,boltz2_mae_pIC50
+molecule_tanimoto,21.04624367,0.4863105552,dense,dense,1210,2.126372214,1.314948938
+molecule_tanimoto,21.04624367,0.4863105552,dense,sparse,1289,1.651733001,1.169393244
+molecule_tanimoto,21.04624367,0.4863105552,sparse,dense,747,2.056481482,1.318536816
+molecule_tanimoto,21.04624367,0.4863105552,sparse,sparse,1309,1.422659855,1.021927995
+molecule_euclidean,21.04624367,23.03145574,dense,dense,1221,2.060691126,1.33147193
+molecule_euclidean,21.04624367,23.03145574,dense,sparse,1278,1.710399337,1.152354367
+molecule_euclidean,21.04624367,23.03145574,sparse,dense,776,1.992618896,1.332532378
+molecule_euclidean,21.04624367,23.03145574,sparse,sparse,1280,1.447016527,1.006723142

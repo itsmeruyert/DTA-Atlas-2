@@ -1,0 +1,221 @@
+{
+  "primary_coverage50": {
+    "coverage_each_sequence": 0.5,
+    "n_main_total": 358,
+    "n_main_without_hit": 42,
+    "main_matched": {
+      "n_matched_proteins": 316,
+      "embedding_distance_vs_mae": {
+        "n": 316,
+        "spearman": 0.22749789433395,
+        "bootstrap_95_ci": [
+          0.11336010606930079,
+          0.329854106935193
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 316,
+        "spearman": 0.14413211658405337,
+        "bootstrap_95_ci": [
+          0.02849895078111378,
+          0.25773393612174633
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 316,
+        "spearman": -0.14413211658405337,
+        "bootstrap_95_ci": [
+          -0.2577339361217464,
+          -0.0284989507811138
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.08336577774989665,
+        "bootstrap_95_ci": [
+          -0.06703285915627571,
+          0.23188583336660828
+        ]
+      }
+    },
+    "all_matched": {
+      "n_matched_proteins": 327,
+      "embedding_distance_vs_mae": {
+        "n": 327,
+        "spearman": 0.21457966184887745,
+        "bootstrap_95_ci": [
+          0.10047466045217815,
+          0.31640493509693696
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 327,
+        "spearman": 0.13464645928733998,
+        "bootstrap_95_ci": [
+          0.01793653367230508,
+          0.24207123635466543
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 327,
+        "spearman": -0.13464645928733998,
+        "bootstrap_95_ci": [
+          -0.24207123635466546,
+          -0.017936533672305122
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.07993320256153746,
+        "bootstrap_95_ci": [
+          -0.06616971143064428,
+          0.2303900806519647
+        ]
+      }
+    }
+  },
+  "sensitivity_coverage80": {
+    "coverage_each_sequence": 0.8,
+    "n_main_total": 358,
+    "n_main_without_hit": 125,
+    "main_matched": {
+      "n_matched_proteins": 233,
+      "embedding_distance_vs_mae": {
+        "n": 233,
+        "spearman": 0.19411430852366005,
+        "bootstrap_95_ci": [
+          0.06393363298380905,
+          0.3107707940768986
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 233,
+        "spearman": 0.18359347768826687,
+        "bootstrap_95_ci": [
+          0.049282866898835195,
+          0.31234473881837604
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 233,
+        "spearman": -0.18359347768826687,
+        "bootstrap_95_ci": [
+          -0.3123447388183761,
+          -0.04928286689883521
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.01052083083539318,
+        "bootstrap_95_ci": [
+          -0.1463498692062901,
+          0.16827661609997752
+        ]
+      }
+    },
+    "all_matched": {
+      "n_matched_proteins": 242,
+      "embedding_distance_vs_mae": {
+        "n": 242,
+        "spearman": 0.17523645903963128,
+        "bootstrap_95_ci": [
+          0.04892590193938795,
+          0.29759201315115624
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 242,
+        "spearman": 0.165882437671218,
+        "bootstrap_95_ci": [
+          0.03630550316142104,
+          0.2982866535231502
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 242,
+        "spearman": -0.165882437671218,
+        "bootstrap_95_ci": [
+          -0.29828665352315026,
+          -0.03630550316142105
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.00935402136841329,
+        "bootstrap_95_ci": [
+          -0.16494170858410762,
+          0.17026075566992824
+        ]
+      }
+    }
+  },
+  "sensitivity_local_no_coverage": {
+    "coverage_each_sequence": 0.0,
+    "n_main_total": 358,
+    "n_main_without_hit": 1,
+    "main_matched": {
+      "n_matched_proteins": 357,
+      "embedding_distance_vs_mae": {
+        "n": 357,
+        "spearman": 0.23682455423048954,
+        "bootstrap_95_ci": [
+          0.13612211428392074,
+          0.3323540747671176
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 357,
+        "spearman": 0.1501222104283155,
+        "bootstrap_95_ci": [
+          0.04801782113910216,
+          0.2521682683453155
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 357,
+        "spearman": -0.1501222104283155,
+        "bootstrap_95_ci": [
+          -0.2521682683453156,
+          -0.048017821139102204
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.08670234380217404,
+        "bootstrap_95_ci": [
+          -0.04042924905672576,
+          0.21051725776868224
+        ]
+      }
+    },
+    "all_matched": {
+      "n_matched_proteins": 369,
+      "embedding_distance_vs_mae": {
+        "n": 369,
+        "spearman": 0.2266558217724981,
+        "bootstrap_95_ci": [
+          0.11570991820229488,
+          0.3162841726714123
+        ]
+      },
+      "sequence_distance_vs_mae": {
+        "n": 369,
+        "spearman": 0.14352424800050842,
+        "bootstrap_95_ci": [
+          0.0378485475759577,
+          0.24450980607036274
+        ]
+      },
+      "sequence_identity_vs_mae": {
+        "n": 369,
+        "spearman": -0.14352424800050842,
+        "bootstrap_95_ci": [
+          -0.24450980607036274,
+          -0.037848547575957715
+        ]
+      },
+      "paired_difference_embedding_minus_sequence": {
+        "spearman_difference": 0.08313157377198968,
+        "bootstrap_95_ci": [
+          -0.0449641312520607,
+          0.21399001754019692
+        ]
+      }
+    }
+  }
+}
