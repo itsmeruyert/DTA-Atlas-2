@@ -49,3 +49,8 @@ After installing the dependencies above, rerun the full extension with:
 ```bash
 python scripts/run_dl_experiments.py
 ```
+
+
+## Hypothesis 2 · Sparsity and affinity error
+
+The [Hypothesis 2 results](hypothesis-2/README.md) document the QB5000 runs, archived inputs, and the protein and molecule sparsity analysis.
