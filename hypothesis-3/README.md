@@ -1,4 +1,4 @@
-# Hypothesis 3: Can nearby pairs help us estimate error?
+# Hypothesis 3: Can past errors help us estimate error on new pairs?
 
 [Main README](../README.md) · [Hypothesis 2](../hypothesis-2/README.md)
 
