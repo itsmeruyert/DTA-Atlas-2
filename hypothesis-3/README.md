@@ -1,7 +1,5 @@
 # Hypothesis 3: Can past errors help us estimate error on new pairs?
 
-## Original experiment
-
 We started with 5,000 Boltz-2 pairs. Of the 4,000 reference pairs, 3,972 had successful predictions. Of the 1,000 test pairs, 997 did. For each test pair, we looked for reference pairs with the same protein or the same molecule. A test pair needed at least three matches to be scored.
 
 The baseline averages the errors from all matches. The neighbour score uses up to five of the closest matches. For a fixed protein, we compare Morgan fingerprints with Tanimoto similarity. For a fixed molecule, we compare proteins using their 3-mers. We sort by estimated error, keep the top quarter, and then calculate the actual MAE of those predictions.
