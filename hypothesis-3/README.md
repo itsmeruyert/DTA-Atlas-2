@@ -1,7 +1,5 @@
 # Hypothesis 3: Can past errors help us estimate error on new pairs?
 
-[Main README](../README.md) · [Hypothesis 2](../hypothesis-2/README.md)
-
 ## Original experiment
 
 We started with 5,000 Boltz-2 pairs. Of the 4,000 reference pairs, 3,972 had successful predictions. Of the 1,000 test pairs, 997 did. For each test pair, we looked for reference pairs with the same protein or the same molecule. A test pair needed at least three matches to be scored.
