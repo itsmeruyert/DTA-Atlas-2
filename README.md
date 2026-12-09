@@ -1,4 +1,4 @@
-# G04 · DTA Atlas II
+# G04 DTA Atlas II
 
 DTA Atlas II studies how to tell which Boltz-2 drug–target affinity predictions are likely to have smaller errors. The current benchmark estimates confidence from errors on related drug–target pairs and evaluates the resulting rankings on held-out measurements.
 
